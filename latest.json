@@ -1,6 +1,6 @@
 {
-  "version": "0.3.12",
-  "name": "bravo 0.3.12",
-  "notes": "Zanim bravo poprosi Cię o zatwierdzenie, pokazuje dokładnie to, co zatwierdzasz — tabelę parametrów ze źródłami, sprzeczne wartości, listę zmian — tuż nad pytaniem. Karty produktów zatwierdzasz po jednej, bez szukania czegokolwiek w folderach · Gdy nie widzisz tabeli przy pytaniu, wystarczy napisać „pokaż tabelę” · Gdy bravo nie może zaktualizować się samo, mówi dokładnie, co kliknąć w aplikacji Claude (Update przy obu wtyczkach)",
-  "url": "https://github.com/mazurian/bravo/releases/tag/v0.3.12"
+  "version": "0.4.0",
+  "name": "bravo 0.4.0",
+  "notes": "Reklamy Google (nowy moduł Ads): audyt i cotygodniowy przegląd konta, teksty reklam sprawdzane z kartą faktów i limitami znaków, 3 największe szanse tygodnia, ostrzeżenia o pułapkach Google i sprawdzenie, czy strona dotrzymuje obietnicy reklamy. Nic nie zmienia się samo w koncie — dostajesz listę do kliknięcia · Raporty: tabele pokazują jednostki (zł, %) i równą liczbę miejsc po przecinku",
+  "url": "https://github.com/mazurian/bravo/releases/tag/v0.4.0"
 }
