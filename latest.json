@@ -1,6 +1,6 @@
 {
-  "version": "0.4.2",
-  "name": "bravo 0.4.2",
-  "notes": "Raport „Największe szanse” pokazuje teraz całą skalę sklepu, a nie jeden przykład. W kafelkach na górze widać od razu, ile kategorii i produktów jest bez opisu (np. „56 z 65 kategorii”) i ile fraz się kanibalizuje. Niżej są osobne sekcje: najdroższe produkty bez opisu (najdroższa półka), kategorie bez opisu na wykresie oraz frazy, o które biją się dwie Twoje strony · Naprawione: komenda `/bravo:aktualizuj` tuż po wydaniu nowej wersji potrafiła przez godzinę odpowiadać „masz najnowszą wersję”. Teraz za każdym razem sprawdza aktualny numer na świeżo. Gdy nie ma internetu, mówi wprost, że nie udało się sprawdzić, zamiast zapewniać, że wszystko jest aktualne",
-  "url": "https://github.com/mazurian/bravo/releases/tag/v0.4.2"
+  "version": "0.4.3",
+  "name": "bravo 0.4.3",
+  "notes": "Raport „Największe szanse” liczy teraz pozycje w Google dla Twojego kraju (z profilu sklepu). Wcześniej wyświetlenia z zagranicy i od botów zawyżały średnią pozycję i robiły z tego fałszywe szanse — strona, która u polskiego klienta jest na 1. miejscu, potrafiła trafić na listę „do poprawy”. Teraz takie strony znikają z listy, a zostają prawdziwe okazje · Każda szansa pokazuje teraz konkretną frazę i jej własną pozycję (a nie średnią całej strony po wszystkich frazach) i mówi wprost, że to średnia z 28 dni w Google, a nie pozycja na żywo. Dzięki temu liczba w raporcie zgadza się z tym, co sam sprawdzisz w przeglądarce lub w narzędziu do pozycji",
+  "url": "https://github.com/mazurian/bravo/releases/tag/v0.4.3"
 }
