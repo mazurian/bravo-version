@@ -1,6 +1,6 @@
 {
-  "version": "0.4.3",
-  "name": "bravo 0.4.3",
-  "notes": "Raport „Największe szanse” liczy teraz pozycje w Google dla Twojego kraju (z profilu sklepu). Wcześniej wyświetlenia z zagranicy i od botów zawyżały średnią pozycję i robiły z tego fałszywe szanse — strona, która u polskiego klienta jest na 1. miejscu, potrafiła trafić na listę „do poprawy”. Teraz takie strony znikają z listy, a zostają prawdziwe okazje · Każda szansa pokazuje teraz konkretną frazę i jej własną pozycję (a nie średnią całej strony po wszystkich frazach) i mówi wprost, że to średnia z 28 dni w Google, a nie pozycja na żywo. Dzięki temu liczba w raporcie zgadza się z tym, co sam sprawdzisz w przeglądarce lub w narzędziu do pozycji",
-  "url": "https://github.com/mazurian/bravo/releases/tag/v0.4.3"
+  "version": "0.4.5",
+  "name": "bravo 0.4.5",
+  "notes": "Naprawione: po aktualizacji narzędzie potrafiło w kółko prosić o tę samą aktualizację („gotowe\", a w nowej rozmowie znów „jest nowsza wersja\"). Powód: nową wersję włącza dopiero restart aplikacji Claude (przycisk „Relaunch to update\" w lewym dolnym rogu), a nie otwarcie nowej rozmowy. Teraz bravo prosi wprost o restart i nie pobiera tej samej wersji drugi raz · Instrukcje aktualizacji (Twoja i dla klientów) mówią teraz wyraźnie: po wgraniu albo aktualizacji najpierw zrestartuj Claude, dopiero potem otwórz nową rozmowę",
+  "url": "https://github.com/mazurian/bravo/releases/tag/v0.4.5"
 }
